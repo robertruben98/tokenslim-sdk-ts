@@ -1,0 +1,52 @@
+{
+  "name": "tokenslim-ai",
+  "version": "0.0.1",
+  "description": "TypeScript/Node SDK for TokenSlim — an LLM context-compression layer that shrinks tool outputs, logs and JSON before they reach the model.",
+  "license": "Apache-2.0",
+  "author": "robertruben98",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/robertruben98/tokenslim-sdk-ts.git"
+  },
+  "keywords": [
+    "llm",
+    "tokens",
+    "context",
+    "compression",
+    "openai",
+    "anthropic",
+    "claude"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
