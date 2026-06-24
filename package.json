@@ -43,6 +43,14 @@
     "test:watch": "vitest",
     "prepublishOnly": "npm run build"
   },
+  "peerDependencies": {
+    "ai": ">=4"
+  },
+  "peerDependenciesMeta": {
+    "ai": {
+      "optional": true
+    }
+  },
   "devDependencies": {
     "@types/node": "^20.19.43",
     "tsup": "^8.3.5",
